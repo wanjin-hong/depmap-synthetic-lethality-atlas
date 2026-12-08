@@ -1,0 +1,7 @@
+A,B,n_alt,dep_alt,dep_frac_alt,n_wt,dep_wt,dep_frac_wt,mean_alt,mean_wt,mean_diff,OR,p,q,pass
+NF2-loss (del OR HIGH) mesothelioma,TEAD1,9,6,0.6667,12,4,0.3333,-0.58,-0.382,-0.197,4.0,0.19838056680161942,0.5951417004048583,False
+NF2-loss (del OR HIGH) mesothelioma,TEAD2,9,0,0.0,12,0,0.0,-0.193,-0.072,-0.122,1.0,1.0,1.0,False
+NF2-loss (del OR HIGH) mesothelioma,TEAD3,9,4,0.4444,12,1,0.0833,-0.385,-0.266,-0.119,8.8,0.11941618752764263,0.5951417004048583,False
+NF2-loss (del OR HIGH) mesothelioma,TEAD4,9,2,0.2222,12,1,0.0833,-0.291,-0.217,-0.074,3.14,0.5533834586466165,0.8039056918313884,False
+NF2-loss (del OR HIGH) mesothelioma,YAP1,9,5,0.5556,12,5,0.4167,-0.68,-0.552,-0.127,1.75,0.6699214098594903,0.8039056918313884,False
+NF2-loss (del OR HIGH) mesothelioma,WWTR1,9,5,0.5556,12,4,0.3333,-0.504,-0.401,-0.103,2.5,0.3964277208859252,0.7928554417718504,False

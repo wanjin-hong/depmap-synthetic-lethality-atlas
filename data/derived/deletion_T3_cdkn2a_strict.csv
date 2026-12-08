@@ -1,0 +1,4 @@
+A,B,n_alt,dep_alt,dep_frac_alt,n_wt,dep_wt,dep_frac_wt,mean_alt,mean_wt,mean_diff,OR,p,q,pass
+CDKN2A-del<=0.25 (strict) pan-cancer,CDK4,354,248,0.7006,820,534,0.6512,-0.729,-0.781,0.051,1.25,0.1058195642046627,0.15872934630699403,False
+CDKN2A-del<=0.25 (strict) pan-cancer,CDK6,354,233,0.6582,820,360,0.439,-0.712,-0.535,-0.177,2.46,5.023018533651977e-12,1.5069055600955934e-11,False
+CDKN2A-del<=0.25 (strict) pan-cancer,EGFR,354,60,0.1695,820,163,0.1988,-0.271,-0.305,0.034,0.82,0.25698516949409944,0.25698516949409944,False

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this atlas, please cite the manuscript and this archive."
+title: "A DepMap synthetic lethality atlas of paralog pairs, MSI-WRN dependency, and CRISPR-knockout limits"
+type: dataset
+authors:
+  - family-names: "Hong"
+    given-names: "WanJin"
+    email: "hong_wanjin@a-star.edu.sg"
+    affiliation: "Institute of Molecular and Cell Biology (IMCB), Agency for Science, Technology and Research (A*STAR), Singapore"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"  # TODO: WanJin to supply ORCID before release
+version: "1.0.0"
+date-released: "2026-12-08"
+license: "CC-BY-4.0"
+keywords:
+  - synthetic lethality
+  - DepMap
+  - paralog pairs
+  - MSI
+  - WRN
+  - CRISPR knockout
+  - cancer dependency
+abstract: >-
+  Code, tables and supplementary data for a DepMap Public 24Q4 synthetic lethality
+  atlas: 1,202,118 gene pairs tested in 1,178 cell lines, 1,326 passing pairs
+  triaged to 14 ranked entries, with copy-number deletion tests and negative
+  controls bounding CRISPR-knockout interpretation. Manuscript submitted to
+  Nature Communications, December 2026.

@@ -1,0 +1,29 @@
+pair	screen	n_alt	reason
+VHL -> PAX8	S2	18	Renal lineage: 16/18 VHL-HIGH lines are RCC; within RCC PAX8 dependency 13/16 (81%) vs 11/14 WT (79%), mean diff +0.103, p = 1.0
+VHL -> HNF1B	S2	18	Renal lineage (same VHL block; RCC lineage factor)
+VHL -> CDH2	S2	18	Renal lineage (same VHL block; RCC lineage factor)
+VHL -> PARD6B	S2	18	Renal lineage (same VHL block)
+VHL -> PARD3	S2	18	Renal lineage (same VHL block)
+VHL -> EPAS1	S2	18	Renal lineage (same VHL block)
+BRAF -> SOX10	S1	126	Melanoma lineage: within-melanoma p = 0.68; SOX10 dependent in 80% of WT melanoma lines
+BRAF -> MDM2	S1	126	Weak / lineage: within-melanoma mean diff -0.152, p = 0.108; MDM2 dependent in 53% of WT melanoma lines
+SMAD4 -> KLF5	S1	87	Fails within-lineage: within-colorectal mean diff -0.083, p = 0.114; per-cancer fractions inconsistent (HNSC 4/11 vs 40/61 WT, reversed)
+KRAS -> CFLAR	S1	190	Fails within-lineage (p = 0.54); CFLAR dependent in 49% of WT lines; colorectal 22/36 vs 17/27 WT
+KRAS -> CTNNB1	S1	190	Fails within-lineage (p = 0.55)
+KRAS -> DOCK5	S1	190	Fails within-lineage (p = 0.25)
+PHRF1 -> UMPS	S1	76	Fails within-lineage (p = 0.55); UMPS dependent in 29% of WT lines; per-cancer inconsistent
+TERT -> SOX10	S1	352	Melanoma lineage (TERT promoter mutations mark melanoma); within-melanoma p = 0.29
+FAT1 -> EGFR	S2	62	Fails within-lineage (HNSC mean diff -0.135, p = 1.0)
+NRAS -> CBFB	S1	71	Fails within-lineage (p = 0.41); CBFB/IRF4 are haematopoietic lineage factors
+NRAS -> IRF4	S1	71	Fails within-lineage (p = 1.0); haematopoietic lineage factor
+APC -> RAB10	S2	78	Colorectal lineage: top-lineage share 0.628; within-colorectal mean diff -0.019
+APC -> KLF5	S2	78	Colorectal lineage; within-colorectal mean diff -0.030
+APC -> KRAS	S2	78	Colorectal lineage; within-colorectal mean diff -0.330, p = 0.29
+APC -> FERMT1	S2	78	Colorectal lineage; within-colorectal mean diff -0.181, p = 0.49
+RB1 -> TFDP1	S2	74	No within-lineage effect (mean diff +0.004, p = 1.0); TFDP1 dependent in 37% of WT lines
+PTEN -> WRN	S2	87	MSI marker: PTEN mutations concentrate in MSI endometrial/colorectal lines; within-top-lineage p = 0.053; collapsed into entry B1
+ZNF862 -> FAM50A	S1	53	Exploratory only: common-dependency B gene (FAM50A 39.7% WT-dependent in S1); n_alt 53, not a small-n pair
+MAP1B -> CDX2	S2	13	Exploratory only: small group (n_alt 13); CDX2 is a single-lineage B gene
+FNIP1 -> MDM4	S2	13	Exploratory only: small group (n_alt 13)
+WDR55 -> ARID1B	S2	16	Exploratory only: small group (n_alt 16)
+146 further unclassified pairs	S1/S2	75 with n_alt 10-27 of 146	Exploratory only: 92 S2-only, 47 S1-only, 7 in both screens; mostly common-dependency B genes (GART, PAICS, CAD, CYC1, UMPS: 29-51% WT-dependent) or single-lineage B genes (CDX2); listed in the full passing files, none is an atlas entry

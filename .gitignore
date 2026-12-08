@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/external/*.csv
+data/external/*.npz
+chronos.npy
+screen_S1_anyvariant_full.npz
+screen_S2_truncating_full.npz

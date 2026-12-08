@@ -1,0 +1,2 @@
+A,B,n_alt,dep_alt,dep_frac_alt,n_wt,dep_wt,dep_frac_wt,mean_alt,mean_wt,mean_diff,OR,p,q,pass
+MYC-amp>=2.0,MYC (self; not in B set),175,174,0.9943,999,939,0.9399,-2.108,-1.68,-0.429,11.12,0.0007351445825149769,,False

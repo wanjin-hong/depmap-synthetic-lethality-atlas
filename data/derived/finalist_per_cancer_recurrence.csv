@@ -1,0 +1,61 @@
+A,B,kind,cancer,n_alt,dep_alt,frac_alt,n_wt,dep_wt,frac_wt
+ARID1A,ARID1B,high,Bladder Urothelial Carcinoma,8,1,0.12,22,0,0.0
+ARID1A,ARID1B,high,Colorectal Adenocarcinoma,12,0,0.0,51,0,0.0
+ARID1A,ARID1B,high,Endometrial Carcinoma,21,5,0.24,7,0,0.0
+ARID1A,ARID1B,high,Esophagogastric Adenocarcinoma,9,2,0.22,36,0,0.0
+ARID1A,ARID1B,high,Invasive Breast Carcinoma,5,1,0.2,44,0,0.0
+ARID1A,ARID1B,high,Mature B-Cell Neoplasms,6,2,0.33,51,0,0.0
+ARID1A,ARID1B,high,Non-Small Cell Lung Cancer,6,0,0.0,92,0,0.0
+ARID1A,ARID1B,high,Ovarian Epithelial Tumor,15,5,0.33,43,0,0.0
+ARID1A,ARID1B,high,Pancreatic Adenocarcinoma,11,2,0.18,34,0,0.0
+SMARCA4,SMARCA2,high,Non-Small Cell Lung Cancer,21,13,0.62,77,8,0.1
+SMARCA4,SMARCA2,high,Ovarian Epithelial Tumor,7,1,0.14,51,3,0.06
+STAG2,STAG1,high,Diffuse Glioma,7,5,0.71,65,0,0.0
+STAG2,STAG1,high,Ewing Sarcoma,6,6,1.0,21,9,0.43
+RPL22,RPL22L1,high,Colorectal Adenocarcinoma,12,8,0.67,51,5,0.1
+RPL22,RPL22L1,high,Endometrial Carcinoma,12,6,0.5,16,1,0.06
+APC,CTNNB1,high,Colorectal Adenocarcinoma,49,39,0.8,14,8,0.57
+APC,CTNNB1,high,Esophagogastric Adenocarcinoma,7,4,0.57,38,12,0.32
+APC,TCF7L2,high,Colorectal Adenocarcinoma,49,34,0.69,14,8,0.57
+APC,TCF7L2,high,Esophagogastric Adenocarcinoma,7,3,0.43,38,14,0.37
+RB1,E2F3,high,Bladder Urothelial Carcinoma,6,3,0.5,24,6,0.25
+RB1,E2F3,high,Diffuse Glioma,9,9,1.0,63,9,0.14
+RB1,E2F3,high,Lung Neuroendocrine Tumor,16,11,0.69,10,4,0.4
+RB1,E2F3,high,Non-Small Cell Lung Cancer,5,2,0.4,93,5,0.05
+RB1,SKP2,high,Bladder Urothelial Carcinoma,6,6,1.0,24,17,0.71
+RB1,SKP2,high,Diffuse Glioma,9,9,1.0,63,37,0.59
+RB1,SKP2,high,Lung Neuroendocrine Tumor,16,14,0.88,10,9,0.9
+RB1,SKP2,high,Non-Small Cell Lung Cancer,5,2,0.4,93,60,0.65
+VHL,PAX8,high,Renal Cell Carcinoma,16,13,0.81,14,11,0.79
+SMAD4,KLF5,any,Colorectal Adenocarcinoma,14,12,0.86,49,30,0.61
+SMAD4,KLF5,any,Esophagogastric Adenocarcinoma,10,6,0.6,35,20,0.57
+SMAD4,KLF5,any,Head and Neck Squamous Cell Carcinoma,11,4,0.36,61,40,0.66
+SMAD4,KLF5,any,Intraductal Papillary Neoplasm of the Bile Duct,5,4,0.8,24,10,0.42
+SMAD4,KLF5,any,Ovarian Epithelial Tumor,6,4,0.67,52,22,0.42
+SMAD4,KLF5,any,Pancreatic Adenocarcinoma,11,7,0.64,34,16,0.47
+BRAF,MDM2,any,Colorectal Adenocarcinoma,19,9,0.47,44,15,0.34
+BRAF,MDM2,any,Endometrial Carcinoma,8,4,0.5,20,5,0.25
+BRAF,MDM2,any,Melanoma,51,39,0.76,15,8,0.53
+BRAF,MDM2,any,Ovarian Epithelial Tumor,8,4,0.5,50,16,0.32
+KRAS,CFLAR,any,Colorectal Adenocarcinoma,36,22,0.61,27,17,0.63
+KRAS,CFLAR,any,Endometrial Carcinoma,7,5,0.71,21,11,0.52
+KRAS,CFLAR,any,Esophagogastric Adenocarcinoma,7,2,0.29,38,22,0.58
+KRAS,CFLAR,any,Intraductal Papillary Neoplasm of the Bile Duct,10,10,1.0,19,14,0.74
+KRAS,CFLAR,any,Mature B-Cell Neoplasms,6,6,1.0,51,28,0.55
+KRAS,CFLAR,any,Non-Cancerous,5,0,0.0,9,2,0.22
+KRAS,CFLAR,any,Non-Small Cell Lung Cancer,36,26,0.72,62,39,0.63
+KRAS,CFLAR,any,Ovarian Epithelial Tumor,11,9,0.82,47,36,0.77
+KRAS,CFLAR,any,Pancreatic Adenocarcinoma,42,33,0.79,3,2,0.67
+PHRF1,UMPS,any,Colorectal Adenocarcinoma,13,7,0.54,50,22,0.44
+PHRF1,UMPS,any,Esophagogastric Adenocarcinoma,5,5,1.0,40,19,0.47
+PHRF1,UMPS,any,Invasive Breast Carcinoma,5,4,0.8,44,22,0.5
+PHRF1,UMPS,any,Mature B-Cell Neoplasms,6,6,1.0,51,44,0.86
+PHRF1,UMPS,any,Non-Small Cell Lung Cancer,5,2,0.4,93,23,0.25
+BRAF,DUSP4,any,Colorectal Adenocarcinoma,19,5,0.26,44,1,0.02
+BRAF,DUSP4,any,Endometrial Carcinoma,8,0,0.0,20,0,0.0
+BRAF,DUSP4,any,Melanoma,51,36,0.71,15,3,0.2
+BRAF,DUSP4,any,Ovarian Epithelial Tumor,8,0,0.0,50,0,0.0
+BRAF,SOX10,any,Colorectal Adenocarcinoma,19,0,0.0,44,3,0.07
+BRAF,SOX10,any,Endometrial Carcinoma,8,1,0.12,20,2,0.1
+BRAF,SOX10,any,Melanoma,51,44,0.86,15,12,0.8
+BRAF,SOX10,any,Ovarian Epithelial Tumor,8,0,0.0,50,2,0.04

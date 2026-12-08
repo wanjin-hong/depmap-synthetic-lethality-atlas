@@ -1,0 +1,3 @@
+A,B,n_alt,dep_alt,dep_frac_alt,n_wt,dep_wt,dep_frac_wt,mean_alt,mean_wt,mean_diff,OR,p,q,pass
+BRCA1/2-del<=0.5 (either),PARP1,27,0,0.0,1147,30,0.0262,-0.178,-0.183,0.005,0.0,1.0,1.0,False
+BRCA1/2-del<=0.5 (either),PARP2,27,1,0.037,1147,2,0.0017,-0.11,-0.082,-0.028,22.02,0.06747646463568449,0.13495292927136898,False
