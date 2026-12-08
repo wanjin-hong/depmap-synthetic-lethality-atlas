@@ -25,3 +25,5 @@ abstract: >-
   triaged to 14 ranked entries, with copy-number deletion tests and negative
   controls bounding CRISPR-knockout interpretation. Manuscript submitted to
   Nature Communications, December 2026.
+
+doi: "10.5281/zenodo.24969540"
